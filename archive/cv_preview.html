@@ -116,6 +116,39 @@
     font-weight: 700;
     margin: 10px 0 4px;
   }
+  .company-banner {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    background: #f1f5f9;
+    border-left: 5px solid #0f172a;
+    border-bottom: 2px solid #0f172a;
+    padding: 8px 12px;
+    margin: 14px 0 14px;
+    border-radius: 0 4px 4px 0;
+  }
+  .page > .company-banner:first-child { margin-top: 0; }
+  .company-name {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    color: #0f172a;
+  }
+  .company-duration {
+    font-size: 13px;
+    font-weight: 700;
+    color: #334155;
+  }
+  .company-sub {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0 0 10px;
+  }
   .proj-head {
     font-weight: 700;
     font-size: 13.5px;
@@ -179,8 +212,9 @@
     </div>
     <div class="toolbar-actions">
       <button onclick="jumpTo(0)">Trang 1</button>
-      <button onclick="jumpTo(1)">4 dự án mới</button>
-      <button onclick="jumpTo(3)">Dự án cũ</button>
+      <button onclick="jumpTo(1)">BPO INFINITY</button>
+      <button onclick="jumpTo(3)">NEXLE</button>
+      <button onclick="jumpTo(5)">OSSTECH</button>
       <button id="toggleHighlight" class="active" onclick="toggleClean()">Đánh dấu mới thêm</button>
       <button onclick="setZoom(-0.1)">−</button>
       <button onclick="setZoom(0.1)">+</button>
@@ -227,6 +261,10 @@
 </ul>
 </div><div class="page">
 <h2 class="sec-title">EXPERIENCE BY PROJECTS</h2>
+<div class="company-banner">
+  <span class="company-name">BPO INFINITY</span>
+  <span class="company-duration">June 2025 – Present (1.5+ years) &middot; Ho Chi Minh, Vietnam</span>
+</div>
 <div class="proj-head new-proj">Project Name: Jojo OS - Enterprise HR &amp; Attendance Platform<span class="badge">Mới thêm</span></div>
 <div class="kv"><span class="k">Duration</span><span class="c">:</span><span class="v">4 months (September 2026 - December 2026)</span></div>
 <div class="kv"><span class="k">Position</span><span class="c">:</span><span class="v">FE Dev.</span></div>
@@ -259,6 +297,7 @@
 <div class="kv"><span class="k">IDE</span><span class="c">:</span><span class="v">VS Code.</span></div>
 <div class="kv"><span class="k">Work Location</span><span class="c">:</span><span class="v">BPO INFINITY, Ho Chi Minh, Vietnam.</span></div>
 </div><div class="page">
+<div class="company-sub">BPO INFINITY &middot; June 2025 – Present (continued)</div>
 <div class="proj-head new-proj">Project Name: Game Gateway Admin - Management Dashboard<span class="badge">Mới thêm</span></div>
 <div class="kv"><span class="k">Duration</span><span class="c">:</span><span class="v">1 month (January 2026)</span></div>
 <div class="kv"><span class="k">Position</span><span class="c">:</span><span class="v">FE Dev.</span></div>
@@ -290,6 +329,10 @@
 <div class="kv"><span class="k">IDE</span><span class="c">:</span><span class="v">VS Code.</span></div>
 <div class="kv"><span class="k">Work Location</span><span class="c">:</span><span class="v">BPO INFINITY, Ho Chi Minh, Vietnam.</span></div>
 </div><div class="page">
+<div class="company-banner">
+  <span class="company-name">NEXLE</span>
+  <span class="company-duration">October 2021 – May 2025 (3.5+ years) &middot; Ho Chi Minh, Vietnam</span>
+</div>
 <div class="proj-head">Project Name: Beahub Spa - web and mobile application</div>
 <div class="kv"><span class="k">Duration</span><span class="c">:</span><span class="v">2+ years (August 2022 - May 2025)</span></div>
 <div class="kv"><span class="k">Position</span><span class="c">:</span><span class="v">FE Dev.</span></div>
@@ -324,6 +367,7 @@
 <div class="kv"><span class="k">IDE</span><span class="c">:</span><span class="v">VS Code.</span></div>
 <div class="kv"><span class="k">Work Location</span><span class="c">:</span><span class="v">Nexle, Ho Chi Minh, Vietnam.</span></div>
 </div><div class="page">
+<div class="company-sub">NEXLE &middot; October 2021 – May 2025 (continued)</div>
 <div class="proj-head">Project Name: Digital Map - Website management of business tax - web app</div>
 <div class="kv"><span class="k">Duration</span><span class="c">:</span><span class="v">6 months (May 2022 - November 2022)</span></div>
 <div class="kv"><span class="k">Position</span><span class="c">:</span><span class="v">FE Dev.</span></div>
@@ -354,6 +398,11 @@
 <div class="kv"><span class="k">Technology</span><span class="c">:</span><span class="v">Android, Avahi daemon</span></div>
 <div class="kv"><span class="k">IDE</span><span class="c">:</span><span class="v">Qt Creator.</span></div>
 <div class="kv"><span class="k">Work Location</span><span class="c">:</span><span class="v">Nexle, Ho Chi Minh, Vietnam.</span></div>
+</div><div class="page">
+<div class="company-banner">
+  <span class="company-name">OSSTECH</span>
+  <span class="company-duration">October 2020 – October 2021 (1 year) &middot; Ho Chi Minh, Vietnam</span>
+</div>
 <div class="proj-head">Project Name: RFID Door Lock System - Embedded App</div>
 <div class="kv"><span class="k">Duration</span><span class="c">:</span><span class="v">1 year (October 2020 - October 2021)</span></div>
 <div class="kv"><span class="k">Position</span><span class="c">:</span><span class="v">Dev.</span></div>
