@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DuongThanhToan_CV December 2026.docx — Preview</title>
+<style>
+  :root {
+    --bg: #eef1f5;
+    --bar-bg: #1e2430;
+    --bar-text: #f3f5f8;
+    --page-bg: #ffffff;
+    --ink: #111111;
+    --muted: #5a6475;
+    --accent: #16a34a;
+    --accent-bg: #ecfdf3;
+    --zoom: 1;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--ink);
+  }
+  .toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--bar-bg);
+    color: var(--bar-text);
+    padding: 10px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.18);
+  }
+  .toolbar-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .file-pill {
+    background: rgba(255,255,255,0.12);
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 12px;
+  }
+  .toolbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  button {
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.16);
+    border-radius: 6px;
+    padding: 5px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  button:hover { background: rgba(255,255,255,0.2); }
+  button.active { background: #16a34a; border-color: #16a34a; }
+  .viewport {
+    padding: 20px 14px 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  .pages-wrap {
+    transform: scale(var(--zoom));
+    transform-origin: top center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 794px;
+    max-width: 100%;
+  }
+  .page {
+    background: var(--page-bg);
+    width: 100%;
+    padding: 52px 58px;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.12);
+    border-radius: 3px;
+    font-family: Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13.3px;
+    line-height: 1.48;
+    color: #000;
+  }
+  .cv-name {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0 0 10px;
+    letter-spacing: 0.4px;
+  }
+  .cv-p {
+    margin: 2px 0 4px;
+  }
+  .sec-title {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 18px 0 8px;
+    letter-spacing: 0.2px;
+  }
+  .page > .sec-title:first-child { margin-top: 0; }
+  .sub-title {
+    font-weight: 700;
+    margin: 10px 0 4px;
+  }
+  .proj-head {
+    font-weight: 700;
+    font-size: 13.5px;
+    border-bottom: 1.5px solid #000;
+    padding-bottom: 2px;
+    margin: 22px 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .page > .proj-head:first-child,
+  .sec-title + .proj-head { margin-top: 8px; }
+  .proj-head.new-proj {
+    background: var(--accent-bg);
+    padding: 4px 6px 3px;
+    border-radius: 3px 3px 0 0;
+  }
+  body.clean-mode .proj-head.new-proj {
+    background: transparent;
+    padding: 0 0 2px;
+  }
+  .badge {
+    background: var(--accent);
+    color: #fff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 10.5px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  body.clean-mode .badge { display: none; }
+  .kv {
+    display: grid;
+    grid-template-columns: 122px 10px 1fr;
+    margin: 2px 0;
+    align-items: start;
+  }
+  .kv .k { white-space: nowrap; }
+  .kv .c { text-align: left; }
+  .kv .v { word-break: break-word; }
+  .cv-list {
+    margin: 4px 0 6px 24px;
+    padding-left: 16px;
+  }
+  .cv-list li {
+    margin: 3px 0;
+  }
+  a { color: #1d4ed8; text-decoration: underline; }
+  @media (max-width: 840px) {
+    .page { padding: 28px 24px; }
+    .kv { grid-template-columns: 104px 10px 1fr; }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <div class="toolbar-left">
+      <span class="file-pill">DuongThanhToan_CV December 2026.docx</span>
+    </div>
+    <div class="toolbar-actions">
+      <button onclick="jumpTo(0)">Trang 1</button>
+      <button onclick="jumpTo(1)">4 dự án mới</button>
+      <button onclick="jumpTo(3)">Dự án cũ</button>
+      <button id="toggleHighlight" class="active" onclick="toggleClean()">Đánh dấu mới thêm</button>
+      <button onclick="setZoom(-0.1)">−</button>
+      <button onclick="setZoom(0.1)">+</button>
+    </div>
+  </div>
+  <div class="viewport">
+    <div class="pages-wrap" id="pages">
+      <div class="page">
+<h1 class="cv-name">DUONG THANH TOAN</h1>
+<p class="cv-p">thanhtoan0306@gmail.com</p>
+<p class="cv-p">+84336696304</p>
+<h2 class="sec-title">OBJECTIVE</h2>
+<p class="cv-p">A dedicated and skilled Software Developer with 6+ years of experience (5+ years in frontend/full-stack web development and 1 year in embedded systems), seeking a challenging role in a dynamic organization to build scalable, high-impact web applications.</p>
+<p class="cv-p">My slogan: “Company benefits are always on top.”</p>
+<h2 class="sec-title">EXPERIENCE SUMMARY</h2>
+<ul class="cv-list">
+<li>5+ years of experience in frontend and full-stack web applications.</li>
+<li>1 year of experience in embedded applications.</li>
+<li>Main technical skills in JavaScript, TypeScript, and ReactJS.</li>
+<li>Domain knowledge in Enterprise HR/Attendance, Gaming Platforms, E-commerce, and online payment methods.</li>
+</ul>
+<h2 class="sec-title">SKILLS</h2>
+<div class="sub-title">Technical Skills</div>
+<ul class="cv-list">
+<li><strong>Programming languages:</strong> JavaScript (main), TypeScript, PHP, Go, C, C++, Python.</li>
+<li><strong>Frameworks/Libraries:</strong> ReactJS, Next.js, NestJS, Express, Mantine, Ant Design, MUI, Tailwind CSS, Bootstrap, React Native, Three.js, HTML, CSS.</li>
+<li><strong>Platforms:</strong> Windows, Ubuntu, macOS, Android, Embedded.</li>
+<li><strong>Tools:</strong> VS Code, Git, GitHub, GitLab, CapRover, Postman.</li>
+<li><strong>Technologies:</strong> Redux Toolkit, TanStack Query, RESTful API, WebSocket, cURL, Docker, Google Cloud Run, PostgreSQL, MySQL, Redis, Vite, Node.js, npm, Yarn.</li>
+<li><strong>UI/UX Design:</strong> Figma, Adobe XD.</li>
+</ul>
+<div class="sub-title">Soft Skills</div>
+<ul class="cv-list">
+<li><strong>Proactive and Inquisitive:</strong> Takes initiative to complete tasks, consistently seeks deeper understanding through insightful questions.</li>
+<li><strong>Strategic Problem-Solving:</strong> Applies systems thinking to analyze problems and identify comprehensive solutions.</li>
+<li><strong>Effective Time and Task Management:</strong> Demonstrates strong self-management skills, prioritizing and organizing work to meet deadlines efficiently.</li>
+<li><strong>Collaborative and Independent Worker:</strong> Thrives in both collaborative team settings and as an independent contributor.</li>
+<li><strong>Adaptable and Quick Learner:</strong> Eager to self-learn and readily adapts to new roles and responsibilities.</li>
+<li><strong>Dedicated and Responsible:</strong> Exemplifies a strong work ethic, attention to detail, and a deep sense of responsibility.</li>
+</ul>
+<h2 class="sec-title">EDUCATION</h2>
+<ul class="cv-list">
+<li>2016 – 2020: Ho Chi Minh City University of Technology and Education, majoring in Biomedical Electronics Engineering (GPA: 7.59/10).</li>
+</ul>
+</div><div class="page">
+<h2 class="sec-title">EXPERIENCE BY PROJECTS</h2>
+<div class="proj-head new-proj">Project Name: Jojo OS - Enterprise HR &amp; Attendance Platform<span class="badge">Mới thêm</span></div>
+<div class="kv"><span class="k">Duration</span><span class="c">:</span><span class="v">4 months (September 2026 - December 2026)</span></div>
+<div class="kv"><span class="k">Position</span><span class="c">:</span><span class="v">FE Dev.</span></div>
+<div class="kv"><span class="k">Description</span><span class="c">:</span><span class="v">Enterprise HR, attendance, payroll, and operations web app (desktop &amp; mobile).</span></div>
+<div class="kv"><span class="k">Responsibilities</span><span class="c">:</span><span class="v"></span></div>
+<ul class="cv-list">
+<li>Built &amp; ported Attendance (Overtime/Leave Statistics, Clock In/Out GPS, Pre-Schedule), Schedule, HR Dashboard, Organization, Employee, Expense, and Cost &amp; Net Profit modules.</li>
+<li>Delivered pixel-perfect Figma UI across desktop, mobile, and dark mode; fixed QA issues and integrated REST APIs.</li>
+</ul>
+<div class="kv"><span class="k">OS</span><span class="c">:</span><span class="v">macOS.</span></div>
+<div class="kv"><span class="k">Languages</span><span class="c">:</span><span class="v">TS, JS, HTML, CSS.</span></div>
+<div class="kv"><span class="k">Framework</span><span class="c">:</span><span class="v">ReactJS, Mantine, Tailwind CSS, FullCalendar, Recharts</span></div>
+<div class="kv"><span class="k">Technology</span><span class="c">:</span><span class="v">Vite, TanStack Query, Zustand, i18next, Vitest, GitLab, Docker</span></div>
+<div class="kv"><span class="k">IDE</span><span class="c">:</span><span class="v">VS Code.</span></div>
+<div class="kv"><span class="k">Work Location</span><span class="c">:</span><span class="v">BPO INFINITY, Ho Chi Minh, Vietnam.</span></div>
+<div class="proj-head new-proj">Project Name: 101View - Game Showcase &amp; API Gateway Integration<span class="badge">Mới thêm</span></div>
+<div class="kv"><span class="k">Duration</span><span class="c">:</span><span class="v">4 months (May 2026 - August 2026)</span></div>
+<div class="kv"><span class="k">Position</span><span class="c">:</span><span class="v">Full-Stack / FE Dev.</span></div>
+<div class="kv"><span class="k">Description</span><span class="c">:</span><span class="v">Game showcase web client (101viewclient), Go SSR contact service (101viewclient-contact), and API Gateway integration (api-gateway, 101API).</span></div>
+<div class="kv"><span class="k">Responsibilities</span><span class="c">:</span><span class="v"></span></div>
+<ul class="cv-list">
+<li>Built responsive game showcase UI with game filtering, animations, and contact modal.</li>
+<li>Developed Go SSR contact feedback service with PostgreSQL &amp; Docker.</li>
+<li>Integrated client signature auth, game launch URL, bet/balance APIs, and duplicate-transaction protection.</li>
+</ul>
+<div class="kv"><span class="k">OS</span><span class="c">:</span><span class="v">macOS.</span></div>
+<div class="kv"><span class="k">Languages</span><span class="c">:</span><span class="v">JS, TS, Go, HTML, CSS.</span></div>
+<div class="kv"><span class="k">Framework</span><span class="c">:</span><span class="v">React 19, Vite, Tailwind CSS, NestJS, Express</span></div>
+<div class="kv"><span class="k">Technology</span><span class="c">:</span><span class="v">PostgreSQL, Prisma, Redis, Elasticsearch, BullMQ, Socket.IO, Docker, Cloud Run</span></div>
+<div class="kv"><span class="k">IDE</span><span class="c">:</span><span class="v">VS Code.</span></div>
+<div class="kv"><span class="k">Work Location</span><span class="c">:</span><span class="v">BPO INFINITY, Ho Chi Minh, Vietnam.</span></div>
+</div><div class="page">
+<div class="proj-head new-proj">Project Name: Game Gateway Admin - Management Dashboard<span class="badge">Mới thêm</span></div>
+<div class="kv"><span class="k">Duration</span><span class="c">:</span><span class="v">1 month (January 2026)</span></div>
+<div class="kv"><span class="k">Position</span><span class="c">:</span><span class="v">FE Dev.</span></div>
+<div class="kv"><span class="k">Description</span><span class="c">:</span><span class="v">Admin dashboard for managing game providers, clients, revenue analytics, and system settings.</span></div>
+<div class="kv"><span class="k">Responsibilities</span><span class="c">:</span><span class="v"></span></div>
+<ul class="cv-list">
+<li>Implemented Dashboard, Client &amp; Game Management, Minimal Calendar, and EN/CN translations.</li>
+<li>Improved responsive layouts and resolved frontend memory leaks.</li>
+</ul>
+<div class="kv"><span class="k">OS</span><span class="c">:</span><span class="v">macOS.</span></div>
+<div class="kv"><span class="k">Languages</span><span class="c">:</span><span class="v">TS, HTML, CSS.</span></div>
+<div class="kv"><span class="k">Framework</span><span class="c">:</span><span class="v">React 19, Vite, MUI, Tailwind CSS</span></div>
+<div class="kv"><span class="k">Technology</span><span class="c">:</span><span class="v">Redux Toolkit, TanStack Query/Table, Socket.IO, i18next, Docker, Nginx</span></div>
+<div class="kv"><span class="k">IDE</span><span class="c">:</span><span class="v">VS Code.</span></div>
+<div class="kv"><span class="k">Work Location</span><span class="c">:</span><span class="v">BPO INFINITY, Ho Chi Minh, Vietnam.</span></div>
+<div class="proj-head new-proj">Project Name: PAX Gaming - Live Game Client &amp; Control Panel<span class="badge">Mới thêm</span></div>
+<div class="kv"><span class="k">Duration</span><span class="c">:</span><span class="v">7 months (June 2025 - December 2025)</span></div>
+<div class="kv"><span class="k">Position</span><span class="c">:</span><span class="v">FE / Full-Stack Dev.</span></div>
+<div class="kv"><span class="k">Description</span><span class="c">:</span><span class="v">Real-time livestream game client (pax: mrlive, wala) and gaming control panel (ctrl).</span></div>
+<div class="kv"><span class="k">Responsibilities</span><span class="c">:</span><span class="v"></span></div>
+<ul class="cv-list">
+<li>Built live game UI with HLS/TCPlayer video streaming, WebSocket updates, 3D/Jackpot animations, custom chips, PWA, and multi-language support.</li>
+<li>Developed Control Panel modules: Login, Bet/Odd Management, Round, Currency Exchange Rate, Block IP, and timezone/i18n.</li>
+</ul>
+<div class="kv"><span class="k">OS</span><span class="c">:</span><span class="v">macOS.</span></div>
+<div class="kv"><span class="k">Languages</span><span class="c">:</span><span class="v">JS, PHP, HTML, CSS.</span></div>
+<div class="kv"><span class="k">Framework</span><span class="c">:</span><span class="v">Bootstrap, jQuery, Apache</span></div>
+<div class="kv"><span class="k">Technology</span><span class="c">:</span><span class="v">WebSocket, TCPlayer, HLS, MySQL, Redis, Docker, Google Cloud Run</span></div>
+<div class="kv"><span class="k">IDE</span><span class="c">:</span><span class="v">VS Code.</span></div>
+<div class="kv"><span class="k">Work Location</span><span class="c">:</span><span class="v">BPO INFINITY, Ho Chi Minh, Vietnam.</span></div>
+</div><div class="page">
+<div class="proj-head">Project Name: Beahub Spa - web and mobile application</div>
+<div class="kv"><span class="k">Duration</span><span class="c">:</span><span class="v">2+ years (August 2022 - May 2025)</span></div>
+<div class="kv"><span class="k">Position</span><span class="c">:</span><span class="v">FE Dev.</span></div>
+<div class="kv"><span class="k">Description</span><span class="c">:</span><span class="v">Management websites for merchants and shops supplying spa products and services. (<a href="https://agent.beahub.com" target="_blank">https://agent.beahub.com</a>) (<a href="https://beahub.com" target="_blank">https://beahub.com</a>) (<a href="https://portal.beahub.com" target="_blank">https://portal.beahub.com</a>)</span></div>
+<div class="kv"><span class="k">Responsibilities</span><span class="c">:</span><span class="v"></span></div>
+<ul class="cv-list">
+<li>Fixing bugs: UI/UX, data display, and form submission issues.</li>
+<li>Writing tests: Using JavaScript to write unit tests and integration tests.</li>
+<li>Implementing and maintaining frontend features: Integrating payment gateway (Stripe), registration forms, webhooks, mobile webview, Dashboard, Shop, Staff, Customer, Order, Product, Service, Appointment, Settings, and Reports.</li>
+<li>Updating test case Excel sheets and discussing with BA to update specifications frequently.</li>
+<li>Helping teammates review code.</li>
+<li>Identifying project issues and discussing with the team in working chat channels.</li>
+</ul>
+<div class="kv"><span class="k">OS</span><span class="c">:</span><span class="v">macOS.</span></div>
+<div class="kv"><span class="k">Languages</span><span class="c">:</span><span class="v">JS, TS, HTML, CSS.</span></div>
+<div class="kv"><span class="k">Framework</span><span class="c">:</span><span class="v">ReactJS, Mocha, Ant Design, React Native</span></div>
+<div class="kv"><span class="k">Technology</span><span class="c">:</span><span class="v">Redux, Docker, Webpack, Node.js v14, npm, Yarn, CapRover, Android, iOS</span></div>
+<div class="kv"><span class="k">IDE</span><span class="c">:</span><span class="v">VS Code.</span></div>
+<div class="kv"><span class="k">Work Location</span><span class="c">:</span><span class="v">Nexle, Ho Chi Minh, Vietnam.</span></div>
+<div class="proj-head">Project Name: Demo AI - Customer Counting Dashboard - Web App</div>
+<div class="kv"><span class="k">Duration</span><span class="c">:</span><span class="v">3 months (November 2022 - January 2023)</span></div>
+<div class="kv"><span class="k">Position</span><span class="c">:</span><span class="v">FE Dev.</span></div>
+<div class="kv"><span class="k">Description</span><span class="c">:</span><span class="v">Management website for commercial malls that summarizes and reports the number of visiting customers (Demo for Emart Dist. 2) (<a href="https://demo-ai-web.devcaprover.nexlesoft.com" target="_blank">https://demo-ai-web.devcaprover.nexlesoft.com</a>)</span></div>
+<div class="kv"><span class="k">Responsibilities</span><span class="c">:</span><span class="v"></span></div>
+<ul class="cv-list">
+<li>Implementing and maintaining frontend features: Using Canvas to set up camera configuration, report charts (bar chart, pie chart, line chart, heatmap), Dashboard, Settings, Malls, and Tenants.</li>
+</ul>
+<div class="kv"><span class="k">OS</span><span class="c">:</span><span class="v">macOS.</span></div>
+<div class="kv"><span class="k">Languages</span><span class="c">:</span><span class="v">JS.</span></div>
+<div class="kv"><span class="k">Framework</span><span class="c">:</span><span class="v">ReactJS, Bootstrap</span></div>
+<div class="kv"><span class="k">Technology</span><span class="c">:</span><span class="v">Canvas, Node.js v12, npm, Yarn</span></div>
+<div class="kv"><span class="k">IDE</span><span class="c">:</span><span class="v">VS Code.</span></div>
+<div class="kv"><span class="k">Work Location</span><span class="c">:</span><span class="v">Nexle, Ho Chi Minh, Vietnam.</span></div>
+</div><div class="page">
+<div class="proj-head">Project Name: Digital Map - Website management of business tax - web app</div>
+<div class="kv"><span class="k">Duration</span><span class="c">:</span><span class="v">6 months (May 2022 - November 2022)</span></div>
+<div class="kv"><span class="k">Position</span><span class="c">:</span><span class="v">FE Dev.</span></div>
+<div class="kv"><span class="k">Description</span><span class="c">:</span><span class="v">Management website for the Ho Chi Minh City Tax Department (<a href="https://bandoso.hcmtax.gov.vn" target="_blank">https://bandoso.hcmtax.gov.vn</a>)</span></div>
+<div class="kv"><span class="k">Responsibilities</span><span class="c">:</span><span class="v"></span></div>
+<ul class="cv-list">
+<li>Maintaining features: Digital Map, Staff List, Report, Feedback.</li>
+<li>Fixing bugs: UI/UX bugs and data bugs.</li>
+</ul>
+<div class="kv"><span class="k">OS</span><span class="c">:</span><span class="v">macOS.</span></div>
+<div class="kv"><span class="k">Languages</span><span class="c">:</span><span class="v">JS, TS, HTML, CSS.</span></div>
+<div class="kv"><span class="k">Framework</span><span class="c">:</span><span class="v">ReactJS, Ant Design</span></div>
+<div class="kv"><span class="k">Tools</span><span class="c">:</span><span class="v">Docker, Webpack, Node.js v12, npm, Yarn</span></div>
+<div class="kv"><span class="k">IDE</span><span class="c">:</span><span class="v">VS Code.</span></div>
+<div class="kv"><span class="k">Work Location</span><span class="c">:</span><span class="v">Nexle, Ho Chi Minh, Vietnam.</span></div>
+<div class="proj-head">Project Name: Marine Dashboard - Android app</div>
+<div class="kv"><span class="k">Duration</span><span class="c">:</span><span class="v">7 months (October 2021 - May 2022)</span></div>
+<div class="kv"><span class="k">Position</span><span class="c">:</span><span class="v">FE Dev.</span></div>
+<div class="kv"><span class="k">Description</span><span class="c">:</span><span class="v">Marine monitor to control Chart, Sonar, and Media for fishing ships (Raymarine).</span></div>
+<div class="kv"><span class="k">Responsibilities</span><span class="c">:</span><span class="v"></span></div>
+<ul class="cv-list">
+<li>Maintaining features: Chart, Sonar, Engine, Settings, and 3rd-party integration.</li>
+<li>Fixing bugs: UI/UX bugs and data bugs.</li>
+</ul>
+<div class="kv"><span class="k">OS</span><span class="c">:</span><span class="v">Ubuntu.</span></div>
+<div class="kv"><span class="k">Languages</span><span class="c">:</span><span class="v">C++, QML</span></div>
+<div class="kv"><span class="k">Framework</span><span class="c">:</span><span class="v">Qt</span></div>
+<div class="kv"><span class="k">Technology</span><span class="c">:</span><span class="v">Android, Avahi daemon</span></div>
+<div class="kv"><span class="k">IDE</span><span class="c">:</span><span class="v">Qt Creator.</span></div>
+<div class="kv"><span class="k">Work Location</span><span class="c">:</span><span class="v">Nexle, Ho Chi Minh, Vietnam.</span></div>
+<div class="proj-head">Project Name: RFID Door Lock System - Embedded App</div>
+<div class="kv"><span class="k">Duration</span><span class="c">:</span><span class="v">1 year (October 2020 - October 2021)</span></div>
+<div class="kv"><span class="k">Position</span><span class="c">:</span><span class="v">Dev.</span></div>
+<div class="kv"><span class="k">Description</span><span class="c">:</span><span class="v">Embedded RFID door lock system supporting Ethernet, wireless communication, and data storage.</span></div>
+<div class="kv"><span class="k">Responsibilities</span><span class="c">:</span><span class="v"></span></div>
+<ul class="cv-list">
+<li>Maintaining features: RFID door lock, Ethernet and wireless communication, and data storage.</li>
+<li>Fixing bugs.</li>
+</ul>
+<div class="kv"><span class="k">OS</span><span class="c">:</span><span class="v">Windows.</span></div>
+<div class="kv"><span class="k">Languages</span><span class="c">:</span><span class="v">C</span></div>
+<div class="kv"><span class="k">Framework</span><span class="c">:</span><span class="v">Nordic SDK, Microchip SDK</span></div>
+<div class="kv"><span class="k">Technology</span><span class="c">:</span><span class="v">RFID, Bluetooth</span></div>
+<div class="kv"><span class="k">IDE</span><span class="c">:</span><span class="v">MPLAB X, SEGGER</span></div>
+<div class="kv"><span class="k">Work Location</span><span class="c">:</span><span class="v">OSSTECH, Ho Chi Minh, Vietnam.</span></div>
+      </div>
+    </div>
+  </div>
+<script>
+  let zoom = 1;
+  function setZoom(delta) {
+    zoom = Math.min(1.4, Math.max(0.6, +(zoom + delta).toFixed(2)));
+    document.documentElement.style.setProperty('--zoom', zoom);
+  }
+  function toggleClean() {
+    const clean = document.body.classList.toggle('clean-mode');
+    document.getElementById('toggleHighlight').classList.toggle('active', !clean);
+  }
+  function jumpTo(pageIndex) {
+    const pages = document.querySelectorAll('.page');
+    if (pages[pageIndex]) pages[pageIndex].scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+</script>
+</body>
+</html>
